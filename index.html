@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="ka" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      იყიდება bementor.ge — პრემიუმ დომენი მენტორინგისა და განათლებისთვის
+    </title>
+    <meta
+      name="description"
+      content="იყიდება bementor.ge — იდეალური დომენი ქოუჩინგის, მენტორინგის პლატფორმის, EdTech სტარტაპისა და ბიზნეს-კონსალტინგისთვის. კონტაქტი: domains.sell.info@gmail.com"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Georgian:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --bg: #071110;
+        --bg-card: rgba(12, 26, 24, 0.78);
+        --bg-chip: rgba(255, 255, 255, 0.05);
+        --text: #eef6f4;
+        --muted: #98b0ab;
+        --border: rgba(212, 175, 55, 0.22);
+        --border-subtle: rgba(255, 255, 255, 0.1);
+        --accent: #10b981;
+        --accent-gold: #e5b84b;
+        --gradient: linear-gradient(135deg, #10b981 0%, #e5b84b 100%);
+        --shadow: 0 26px 70px rgba(0, 0, 0, 0.52);
+      }
+
+      [data-theme="light"] {
+        --bg: #f5f7f6;
+        --bg-card: rgba(255, 255, 255, 0.9);
+        --bg-chip: rgba(16, 185, 129, 0.08);
+        --text: #0f201d;
+        --muted: #4b625d;
+        --border: rgba(180, 134, 24, 0.28);
+        --border-subtle: rgba(15, 32, 29, 0.1);
+        --accent: #059669;
+        --accent-gold: #b8860b;
+        --gradient: linear-gradient(135deg, #059669 0%, #c8961e 100%);
+        --shadow: 0 20px 55px rgba(15, 32, 29, 0.09);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Noto Sans Georgian", "Inter", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        min-height: 100svh;
+        overflow-x: hidden;
+        transition:
+          background 0.35s ease,
+          color 0.35s ease;
+        line-height: 1.65;
+      }
+
+      /* Animated Blueprint Grid + Glow */
+      .bg-grid {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+        background-image:
+          linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px
+          );
+        background-size: 44px 44px;
+        mask-image: radial-gradient(
+          circle at 50% 20%,
+          #000 35%,
+          transparent 85%
+        );
+        -webkit-mask-image: radial-gradient(
+          circle at 50% 20%,
+          #000 35%,
+          transparent 85%
+        );
+      }
+
+      [data-theme="light"] .bg-grid {
+        background-image:
+          linear-gradient(
+            to right,
+            rgba(15, 32, 29, 0.045) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(15, 32, 29, 0.045) 1px,
+            transparent 1px
+          );
+      }
+
+      .glow {
+        position: fixed;
+        border-radius: 50%;
+        filter: blur(110px);
+        opacity: 0.28;
+        pointer-events: none;
+        z-index: 0;
+        animation: floatGlow 14s ease-in-out infinite alternate;
+      }
+      .glow-1 {
+        width: 420px;
+        height: 420px;
+        top: -150px;
+        right: -80px;
+        background: var(--accent);
+      }
+      .glow-2 {
+        width: 380px;
+        height: 380px;
+        bottom: -140px;
+        left: -90px;
+        background: var(--accent-gold);
+        animation-delay: -6s;
+      }
+
+      @keyframes floatGlow {
+        from {
+          transform: translate(0, 0) scale(1);
+        }
+        to {
+          transform: translate(-36px, 28px) scale(1.1);
+        }
+      }
+
+      .wrapper {
+        position: relative;
+        z-index: 1;
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 20px 18px 56px;
+        display: flex;
+        flex-direction: column;
+        min-height: 100svh;
+      }
+
+      /* Header — 320px Safe */
+      .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        padding: 12px 18px;
+        border-radius: 18px;
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        box-shadow: var(--shadow);
+        margin-bottom: 42px;
+        max-width: 100%;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        color: var(--text);
+        font-weight: 800;
+        font-size: 1.05rem;
+        letter-spacing: -0.02em;
+      }
+
+      .brand-mark {
+        width: 28px;
+        height: 28px;
+        border-radius: 8px;
+        background: var(--gradient);
+        color: #071110;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 800;
+        font-size: 0.92rem;
+      }
+
+      .controls {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+      }
+
+      .lang-group {
+        display: inline-flex;
+        padding: 3px;
+        border-radius: 10px;
+        background: var(--bg-chip);
+        border: 1px solid var(--border-subtle);
+      }
+
+      .lang-btn {
+        border: none;
+        background: transparent;
+        color: var(--muted);
+        font-family: inherit;
+        font-size: 0.78rem;
+        font-weight: 700;
+        padding: 6px 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all 0.25s ease;
+      }
+
+      .lang-btn.active {
+        background: var(--gradient);
+        color: #071110;
+      }
+
+      .theme-btn {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        border: 1px solid var(--border-subtle);
+        background: var(--bg-chip);
+        color: var(--text);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        flex-shrink: 0;
+        transition:
+          transform 0.2s ease,
+          border-color 0.2s ease;
+      }
+
+      .theme-btn:hover {
+        transform: scale(1.05);
+        border-color: var(--accent-gold);
+      }
+
+      /* Hero Split Layout */
+      .hero {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 28px;
+        align-items: stretch;
+        margin-bottom: 44px;
+      }
+
+      .hero-main {
+        background: var(--bg-card);
+        border: 1px solid var(--border);
+        border-radius: 26px;
+        padding: clamp(26px, 5vw, 48px);
+        backdrop-filter: blur(20px);
+        box-shadow: var(--shadow);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        width: fit-content;
+        padding: 6px 13px;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.03em;
+        background: var(--bg-chip);
+        border: 1px solid var(--border);
+        color: var(--accent-gold);
+        margin-bottom: 18px;
+      }
+
+      .pulse {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--accent);
+        box-shadow: 0 0 12px var(--accent);
+        animation: pulse 2s infinite;
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+          opacity: 1;
+        }
+        50% {
+          transform: scale(1.3);
+          opacity: 0.7;
+        }
+      }
+
+      h1 {
+        font-size: clamp(2rem, 4.6vw, 3.35rem);
+        line-height: 1.15;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        margin-bottom: 16px;
+      }
+
+      .domain-highlight {
+        background: var(--gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .lead {
+        color: var(--muted);
+        font-size: clamp(0.98rem, 1.8vw, 1.1rem);
+        margin-bottom: 26px;
+      }
+
+      .cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 13px 24px;
+        border-radius: 13px;
+        background: var(--gradient);
+        color: #071110;
+        font-weight: 800;
+        font-size: 0.96rem;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 28px rgba(16, 185, 129, 0.28);
+      }
+
+      .btn-outline {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 20px;
+        border-radius: 13px;
+        border: 1px solid var(--border);
+        background: transparent;
+        color: var(--text);
+        font-family: inherit;
+        font-weight: 600;
+        font-size: 0.93rem;
+        cursor: pointer;
+        transition:
+          background 0.2s ease,
+          border-color 0.2s ease;
+      }
+
+      .btn-outline:hover {
+        background: var(--bg-chip);
+        border-color: var(--accent);
+      }
+
+      .status-msg {
+        min-height: 22px;
+        margin-top: 10px;
+        font-size: 0.86rem;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      /* Right Side Value Card */
+      .hero-side {
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        border-radius: 26px;
+        padding: 28px;
+        backdrop-filter: blur(20px);
+        box-shadow: var(--shadow);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .side-title {
+        font-size: 0.82rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--accent-gold);
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+
+      .stat-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .stat-item {
+        padding: 14px;
+        border-radius: 14px;
+        background: var(--bg-chip);
+        border: 1px solid var(--border-subtle);
+      }
+
+      .stat-item strong {
+        display: block;
+        font-size: 0.96rem;
+        margin-bottom: 2px;
+      }
+
+      .stat-item span {
+        font-size: 0.84rem;
+        color: var(--muted);
+      }
+
+      .email-strip {
+        padding: 14px;
+        border-radius: 14px;
+        border: 1px dashed var(--border);
+        text-align: center;
+        font-size: 0.9rem;
+        word-break: break-all;
+      }
+
+      .email-strip a {
+        color: var(--text);
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .email-strip a:hover {
+        text-decoration: underline;
+      }
+
+      /* Use Cases Grid */
+      .section-head {
+        text-align: center;
+        margin-bottom: 22px;
+      }
+
+      .section-head h2 {
+        font-size: clamp(1.35rem, 3vw, 1.9rem);
+        font-weight: 800;
+        margin-bottom: 6px;
+      }
+
+      .section-head p {
+        color: var(--muted);
+        font-size: 0.96rem;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        margin-bottom: 36px;
+      }
+
+      .card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-subtle);
+        border-radius: 20px;
+        padding: 24px;
+        transition:
+          transform 0.25s ease,
+          border-color 0.25s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-4px);
+        border-color: var(--border);
+      }
+
+      .card-num {
+        font-size: 0.8rem;
+        font-weight: 800;
+        color: var(--accent-gold);
+        margin-bottom: 10px;
+        letter-spacing: 0.06em;
+      }
+
+      .card h3 {
+        font-size: 1.05rem;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+
+      .card p {
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      footer {
+        margin-top: auto;
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.84rem;
+        padding-top: 20px;
+        border-top: 1px solid var(--border-subtle);
+      }
+
+      /* Entrance Animation */
+      .reveal {
+        opacity: 0;
+        transform: translateY(18px);
+        animation: fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      .d1 {
+        animation-delay: 0.08s;
+      }
+      .d2 {
+        animation-delay: 0.16s;
+      }
+      .d3 {
+        animation-delay: 0.24s;
+      }
+
+      @keyframes fadeInUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Responsive */
+      @media (max-width: 860px) {
+        .hero {
+          grid-template-columns: 1fr;
+        }
+        .grid-3 {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .wrapper {
+          padding: 14px 12px 40px;
+        }
+        .header {
+          padding: 10px 12px;
+          margin-bottom: 24px;
+        }
+        .cta-row {
+          flex-direction: column;
+        }
+        .btn-primary,
+        .btn-outline {
+          width: 100%;
+        }
+      }
+
+      @media (max-width: 380px) {
+        .header {
+          justify-content: center;
+        }
+        .controls {
+          width: 100%;
+          justify-content: space-between;
+        }
+        .lang-btn {
+          padding: 5px 8px;
+          font-size: 0.72rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="glow glow-1" aria-hidden="true"></div>
+    <div class="glow glow-2" aria-hidden="true"></div>
+
+    <div class="wrapper">
+      <header class="header reveal">
+        <a href="#" class="brand">
+          <span class="brand-mark">B</span>
+          <span>bementor.ge</span>
+        </a>
+
+        <div class="controls">
+          <div class="lang-group" role="tablist" aria-label="Language switcher">
+            <button class="lang-btn active" type="button" data-lang="ka">
+              ქარ
+            </button>
+            <button class="lang-btn" type="button" data-lang="ru">РУС</button>
+            <button class="lang-btn" type="button" data-lang="en">ENG</button>
+          </div>
+          <button
+            class="theme-btn"
+            id="themeToggle"
+            type="button"
+            aria-label="Toggle theme"
+          >
+            🌓
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-main reveal d1">
+            <div class="eyebrow">
+              <span class="pulse"></span>
+              <span data-i18n="badge">პრემიუმ ბიზნეს-დომენი გასაყიდად</span>
+            </div>
+
+            <h1 data-i18n-html="headline">
+              იყიდება <span class="domain-highlight">bementor.ge</span> —
+              სახელი, რომელიც ნდობას ქმნის
+            </h1>
+
+            <p class="lead" data-i18n="lead">
+              ერთხელ წაკითხვისთანავე გასაგები, ავტორიტეტული და მასშტაბირებადი
+              ბრენდი. იდეალური საფუძველია ქოუჩინგისთვის, მენტორინგის
+              პლატფორმისთვის, ბიზნეს-კონსალტინგისთვის ან საგანმანათლებლო
+              აკადემიისთვის.
+            </p>
+
+            <div class="cta-row">
+              <a
+                class="btn-primary"
+                href="mailto:domains.sell.info@gmail.com?subject=Offer%20for%20bementor.ge"
+                data-i18n="cta"
+              >
+                შეთავაზების გაგზავნა
+              </a>
+              <button
+                class="btn-outline"
+                type="button"
+                id="copyBtn"
+                data-i18n="copy"
+              >
+                ელფოსტის კოპირება
+              </button>
+            </div>
+            <div
+              class="status-msg"
+              id="statusMsg"
+              role="status"
+              aria-live="polite"
+            ></div>
+          </div>
+
+          <aside class="hero-side reveal d2">
+            <div>
+              <div class="side-title" data-i18n="sideTitle">
+                რატომ არის ეს დომენი ძვირფასი
+              </div>
+              <ul class="stat-list">
+                <li class="stat-item">
+                  <strong data-i18n="s1t">მოწოდება მოქმედებისკენ</strong>
+                  <span data-i18n="s1d"
+                    >„Be Mentor“ პირდაპირ ლიდერობასა და ექსპერტობას
+                    უკავშირდება.</span
+                  >
+                </li>
+                <li class="stat-item">
+                  <strong data-i18n="s2t">სუფთა .ge იმიჯი</strong>
+                  <span data-i18n="s2d"
+                    >მარტივი დასაწერია, ადვილად იმახსოვრება და ძლიერია
+                    SEO-სთვის.</span
+                  >
+                </li>
+                <li class="stat-item">
+                  <strong data-i18n="s3t">სწრაფი გადაფორმება</strong>
+                  <span data-i18n="s3d"
+                    >შეთანხმებისთანავე ოპერატიული გადაცემა რეგისტრატორში.</span
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="email-strip">
+              <div
+                style="
+                  color: var(--muted);
+                  font-size: 0.8rem;
+                  margin-bottom: 4px;
+                "
+                data-i18n="contactLabel"
+              >
+                კონტაქტი / ფასზე შეთანხმება
+              </div>
+              <a href="mailto:domains.sell.info@gmail.com"
+                >domains.sell.info@gmail.com</a
+              >
+            </div>
+          </aside>
+        </section>
+
+        <section class="reveal d3">
+          <div class="section-head">
+            <h2 data-i18n="useTitle">რისთვის გამოდგება იდეალურად?</h2>
+            <p data-i18n="useSub">
+              დომენი, რომელიც პირველივე დღიდან ამაღლებს თქვენი პროექტის ფასსა და
+              სანდოობას.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <div class="card-num">01</div>
+              <h3 data-i18n="c1t">მენტორინგის მარკეტპლეისი</h3>
+              <p data-i18n="c1d">
+                პლატფორმა, სადაც სტუდენტები, სტარტაპერები და პროფესიონალები
+                პოულობენ თავიანთ მენტორს.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-num">02</div>
+              <h3 data-i18n="c2t">EdTech &amp; ონლაინ აკადემია</h3>
+              <p data-i18n="c2d">
+                კურსები, ვორქშოპები, ტრენინგ-ცენტრი და კარიერული განვითარების
+                პროგრამები.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-num">03</div>
+              <h3 data-i18n="c3t">პირადი ბრენდი და კონსალტინგი</h3>
+              <p data-i18n="c3d">
+                ბიზნეს-ქოუჩის, HR-ექსპერტის ან საკონსულტაციო კომპანიის
+                პრესტიჟული ვებ-მისამართი.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <span id="year"></span> &copy; <strong>bementor.ge</strong> ·
+        domains.sell.info@gmail.com
+      </footer>
+    </div>
+
+    <script>
+      const CONFIG = {
+        domain: "bementor.ge",
+        email: "domains.sell.info@gmail.com",
+      };
+
+      const I18N = {
+        ka: {
+          docTitle:
+            "იყიდება bementor.ge — პრემიუმ დომენი მენტორინგისა და განათლებისთვის",
+          badge: "პრემიუმ ბიზნეს-დომენი გასაყიდად",
+          headline:
+            'იყიდება <span class="domain-highlight">bementor.ge</span> — სახელი, რომელიც ნდობას ქმნის',
+          lead: "ერთხელ წაკითხვისთანავე გასაგები, ავტორიტეტული და მასშტაბირებადი ბრენდი. იდეალური საფუძველია ქოუჩინგისთვის, მენტორინგის პლატფორმისთვის, ბიზნეს-კონსალტინგისთვის ან საგანმანათლებლო აკადემიისთვის.",
+          cta: "შეთავაზების გაგზავნა",
+          copy: "ელფოსტის კოპირება",
+          copied: "ელფოსტა დაკოპირდა!",
+          sideTitle: "რატომ არის ეს დომენი ძვირფასი",
+          s1t: "მოწოდება მოქმედებისკენ",
+          s1d: "„Be Mentor“ პირდაპირ ლიდერობასა და ექსპერტობას უკავშირდება.",
+          s2t: "სუფთა .ge იმიჯი",
+          s2d: "მარტივი დასაწერია, ადვილად იმახსოვრება და ძლიერია SEO-სთვის.",
+          s3t: "სწრაფი გადაფორმება",
+          s3d: "შეთანხმებისთანავე ოპერატიული გადაცემა რეგისტრატორში.",
+          contactLabel: "კონტაქტი / ფასზე შეთანხმება",
+          useTitle: "რისთვის გამოდგება იდეალურად?",
+          useSub:
+            "დომენი, რომელიც პირველივე დღიდან ამაღლებს თქვენი პროექტის ფასსა და სანდოობას.",
+          c1t: "მენტორინგის მარკეტპლეისი",
+          c1d: "პლატფორმა, სადაც სტუდენტები, სტარტაპერები და პროფესიონალები პოულობენ თავიანთ მენტორს.",
+          c2t: "EdTech & ონლაინ აკადემია",
+          c2d: "კურსები, ვორქშოპები, ტრენინგ-ცენტრი და კარიერული განვითარების პროგრამები.",
+          c3t: "პირადი ბრენდი და კონსალტინგი",
+          c3d: "ბიზნეს-ქოუჩის, HR-ექსპერტის ან საკონსულტაციო კომპანიის პრესტიჟული ვებ-მისამართი.",
+        },
+        ru: {
+          docTitle:
+            "Продаётся bementor.ge — премиум-домен для менторства и образования",
+          badge: "Премиум бизнес-домен в продаже",
+          headline:
+            'Продаётся <span class="domain-highlight">bementor.ge</span> — имя, которое вызывает доверие',
+          lead: "Понятный с первого взгляда, авторитетный и масштабируемый бренд. Идеальная основа для коучинга, платформы менторства, бизнес-консалтинга или образовательной академии.",
+          cta: "Отправить предложение",
+          copy: "Копировать почту",
+          copied: "Почта скопирована!",
+          sideTitle: "Почему этот домен ценен",
+          s1t: "Призыв к лидерству",
+          s1d: "«Be Mentor» напрямую ассоциируется с опытом и наставничеством.",
+          s2t: "Чистый имидж .ge",
+          s2d: "Легко пишется, отлично запоминается и подходит для SEO.",
+          s3t: "Быстрая передача",
+          s3d: "Оперативное переоформление у регистратора сразу после сделки.",
+          contactLabel: "Контакт / обсуждение цены",
+          useTitle: "Для чего подойдёт идеально?",
+          useSub:
+            "Домен, который с первого дня усиливает статус и доверие к проекту.",
+          c1t: "Маркетплейс менторов",
+          c1d: "Платформа, где студенты, стартаперы и специалисты находят своего наставника.",
+          c2t: "EdTech и онлайн-академия",
+          c2d: "Курсы, воркшопы, тренинги и программы карьерного роста.",
+          c3t: "Личный бренд и консалтинг",
+          c3d: "Престижный адрес для бизнес-коуча, HR-эксперта или консалтинговой компании.",
+        },
+        en: {
+          docTitle:
+            "bementor.ge is for sale — Premium Mentoring & EdTech Domain",
+          badge: "Premium business domain for sale",
+          headline:
+            '<span class="domain-highlight">bementor.ge</span> is for sale — a name that builds trust',
+          lead: "Clear at a glance, authoritative, and scalable. The ideal foundation for a coaching practice, mentoring marketplace, business consultancy, or modern learning academy.",
+          cta: "Send an offer",
+          copy: "Copy email",
+          copied: "Email copied!",
+          sideTitle: "Why this domain stands out",
+          s1t: "Action-driven brand",
+          s1d: "“Be Mentor” instantly signals leadership, growth, and expertise.",
+          s2t: "Clean .ge presence",
+          s2d: "Easy to type, easy to remember, and strong for local SEO.",
+          s3t: "Fast transfer",
+          s3d: "Smooth, direct domain transfer at the registrar once agreed.",
+          contactLabel: "Contact / price negotiation",
+          useTitle: "Best suited for",
+          useSub:
+            "A domain that elevates credibility and perceived value from day one.",
+          c1t: "Mentoring Marketplace",
+          c1d: "Connect founders, students, and professionals with experienced mentors.",
+          c2t: "EdTech & Online Academy",
+          c2d: "Launch courses, workshops, cohorts, and career development programs.",
+          c3t: "Personal Brand & Consulting",
+          c3d: "A prestigious web address for an executive coach or advisory firm.",
+        },
+      };
+
+      let currentLang = localStorage.getItem("bementor_lang") || "ka";
+      let currentTheme = localStorage.getItem("bementor_theme") || "dark";
+
+      function applyTheme(theme) {
+        currentTheme = theme;
+        document.documentElement.setAttribute("data-theme", theme);
+        localStorage.setItem("bementor_theme", theme);
+      }
+
+      function applyLang(lang) {
+        currentLang = I18N[lang] ? lang : "ka";
+        const t = I18N[currentLang];
+        document.documentElement.lang = currentLang;
+        document.title = t.docTitle;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (t[key]) el.textContent = t[key];
+        });
+        document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+          const key = el.getAttribute("data-i18n-html");
+          if (t[key]) el.innerHTML = t[key];
+        });
+        document.getElementById("statusMsg").textContent = "";
+        document.querySelectorAll("[data-lang]").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.lang === currentLang);
+        });
+        localStorage.setItem("bementor_lang", currentLang);
+      }
+
+      document.querySelectorAll("[data-lang]").forEach((btn) => {
+        btn.addEventListener("click", () => applyLang(btn.dataset.lang));
+      });
+
+      document.getElementById("themeToggle").addEventListener("click", () => {
+        applyTheme(currentTheme === "dark" ? "light" : "dark");
+      });
+
+      document.getElementById("copyBtn").addEventListener("click", async () => {
+        const msg = document.getElementById("statusMsg");
+        try {
+          await navigator.clipboard.writeText(CONFIG.email);
+          msg.textContent = I18N[currentLang].copied;
+        } catch {
+          msg.textContent = CONFIG.email;
+        }
+      });
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+      applyTheme(currentTheme);
+      applyLang(currentLang);
+    </script>
+  </body>
+</html>
